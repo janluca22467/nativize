@@ -1,10 +1,10 @@
-# unslop-apple
+# nativize
 
-![The same SwiftUI app before and after unslop-apple](docs/before-after.png)
+![The same SwiftUI app before and after nativize](docs/before-after.png)
 
 **AI-written SwiftUI has a look.** Purple gradients, rounded cards with glowing shadows, emoji as icons, `.font(.system(size: 34, weight: .heavy))` everywhere, a fake sidebar made of buttons, and a Mac app that is really an iPhone app in a window.
 
-unslop-apple is a skill for Claude Code, Codex and other coding agents that turns that into an app that feels like it shipped with macOS or iOS. It finds the slop first, then hands the work back to the system: `NavigationSplitView` instead of a fake sidebar, `Form` instead of cards with toggles, SF Symbols instead of emoji, text styles instead of fixed sizes, semantic colors instead of hex values, so Dark Mode, Dynamic Type, accessibility and Liquid Glass just work.
+nativize is a skill for Claude Code, Codex and other coding agents that turns that into an app that feels like it shipped with macOS or iOS. It finds the slop first, then hands the work back to the system: `NavigationSplitView` instead of a fake sidebar, `Form` instead of cards with toggles, SF Symbols instead of emoji, text styles instead of fixed sizes, semantic colors instead of hex values, so Dark Mode, Dynamic Type, accessibility and Liquid Glass just work.
 
 It comes with `audit.py`, a dependency-free scanner that lists more than 30 kinds of slop in your Swift files with file and line, so you can run it in CI too.
 
@@ -13,8 +13,8 @@ It comes with `audit.py`, a dependency-free scanner that lists more than 30 kind
 **Claude Code**, as a plugin:
 
 ```bash
-claude plugin marketplace add janluca22467/unslop-apple
-claude plugin install unslop-apple@unslop-apple
+claude plugin marketplace add janluca22467/nativize
+claude plugin install nativize@nativize
 ```
 
 Then start a new session, or run `/reload-plugins`.
@@ -22,16 +22,16 @@ Then start a new session, or run `/reload-plugins`.
 **Codex:**
 
 ```
-$skill-installer install https://github.com/janluca22467/unslop-apple/tree/main/skills/unslop-apple
+$skill-installer install https://github.com/janluca22467/nativize/tree/main/skills/nativize
 ```
 
-**Any other agent:** copy `skills/unslop-apple` into its skills folder, for example `~/.claude/skills/` or `~/.agents/skills/`.
+**Any other agent:** copy `skills/nativize` into its skills folder, for example `~/.claude/skills/` or `~/.agents/skills/`.
 
 ## Use
 
 ```
-/unslop-apple this app
-/unslop-apple the settings window, just do it
+/nativize this app
+/nativize the settings window, just do it
 make this feel like a native Mac app
 ```
 
@@ -47,19 +47,19 @@ The rules live in plain Markdown, so you can read and change them:
 
 | File | What's in it |
 |---|---|
-| [SKILL.md](skills/unslop-apple/SKILL.md) | The process and the nine passes |
-| [signs.md](skills/unslop-apple/references/signs.md) | Every sign of slop it looks for |
-| [macos.md](skills/unslop-apple/references/macos.md) | Scenes, sidebar, toolbar, Settings window, menus |
-| [ios.md](skills/unslop-apple/references/ios.md) | Tab bars, navigation stacks, lists, sheets |
-| [tokens.md](skills/unslop-apple/references/tokens.md) | Spacing, text styles, colors, radii, symbols, animation |
-| [copy.md](skills/unslop-apple/references/copy.md) | Capitalization, ellipses, buttons, errors, words to drop |
+| [SKILL.md](skills/nativize/SKILL.md) | The process and the nine passes |
+| [signs.md](skills/nativize/references/signs.md) | Every sign of slop it looks for |
+| [macos.md](skills/nativize/references/macos.md) | Scenes, sidebar, toolbar, Settings window, menus |
+| [ios.md](skills/nativize/references/ios.md) | Tab bars, navigation stacks, lists, sheets |
+| [tokens.md](skills/nativize/references/tokens.md) | Spacing, text styles, colors, radii, symbols, animation |
+| [copy.md](skills/nativize/references/copy.md) | Capitalization, ellipses, buttons, errors, words to drop |
 
 ## Just the scanner
 
 ```bash
-python3 skills/unslop-apple/scripts/audit.py Sources/
-python3 skills/unslop-apple/scripts/audit.py Sources/ --min medium --strict
-python3 skills/unslop-apple/scripts/audit.py Sources/ --json
+python3 skills/nativize/scripts/audit.py Sources/
+python3 skills/nativize/scripts/audit.py Sources/ --min medium --strict
+python3 skills/nativize/scripts/audit.py Sources/ --json
 ```
 
 ```
@@ -78,6 +78,10 @@ Sources/Plantly.swift:169: high: [glow] Colored shadow with a large radius is a 
 swift run --package-path examples/before
 swift run --package-path examples/after
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
 
 ## Credits
 

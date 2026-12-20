@@ -17,4 +17,4 @@ jobs:
           swift build --package-path examples/before
           swift build --package-path examples/after
       - name: After example passes the audit
-        run: python3 skills/unslop-apple/scripts/audit.py examples/after --min medium --strict
+        run: python3 skills/nativize/scripts/audit.py examples/after --min medium --strict

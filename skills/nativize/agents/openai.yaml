@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nativize"
+  short_description: "Make AI-written SwiftUI look native on macOS and iOS"
+  default_prompt: "Use $nativize on this app so it looks and behaves like a native Apple app."

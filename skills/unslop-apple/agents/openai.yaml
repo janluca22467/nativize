@@ -1,4 +1,0 @@
-interface:
-  display_name: "Unslop Apple"
-  short_description: "Make AI-written SwiftUI look native on macOS and iOS"
-  default_prompt: "Use $unslop-apple on this app so it looks and behaves like a native Apple app."

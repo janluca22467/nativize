@@ -1,10 +1,10 @@
 {
-  "name": "unslop-apple",
+  "name": "nativize",
   "description": "A skill that makes AI-written SwiftUI look and behave like a native Apple app",
   "owner": { "name": "janluca22467" },
   "plugins": [
     {
-      "name": "unslop-apple",
+      "name": "nativize",
       "source": "./",
       "description": "Turns vibecoded, AI-looking SwiftUI into apps that feel like they shipped with macOS and iOS"
     }

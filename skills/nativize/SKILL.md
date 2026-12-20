@@ -1,14 +1,14 @@
 ---
-name: unslop-apple
-description: Turns vibecoded, AI-looking SwiftUI into an app that feels like it shipped with macOS or iOS. Finds the slop first (hard-coded colors and font sizes, purple gradients, card grids with big shadows, emoji icons, custom title bars and buttons, pulsing animations, shouty copy), then fixes structure, controls, type, color, symbols, spacing, copy, motion and accessibility in that order, using system components instead of imitations of them. Use when the user asks to unslop, polish, clean up or "make native" a SwiftUI or AppKit screen, when a Mac or iPhone app looks like a web page or a template, or when it ignores Dark Mode, Dynamic Type or the platform's conventions.
-license: See LICENSE in the repository
+name: nativize
+description: Turns vibecoded, AI-looking SwiftUI into an app that feels like it shipped with macOS or iOS. Finds the slop first (hard-coded colors and font sizes, purple gradients, card grids with big shadows, emoji icons, custom title bars and buttons, pulsing animations, shouty copy), then fixes structure, controls, type, color, symbols, spacing, copy, motion and accessibility in that order, using system components instead of imitations of them. Use when the user asks to nativize, unslop, polish, clean up or "make native" a SwiftUI or AppKit screen, when a Mac or iPhone app looks like a web page or a template, or when it ignores Dark Mode, Dynamic Type or the platform's conventions.
+license: MIT
 ---
 
-# unslop-apple
+# nativize
 
 AI-written SwiftUI has a look. Every view is a rounded card with a drop shadow, every background is a gradient, every number is `.font(.system(size: 34, weight: .heavy, design: .rounded))`, every icon is an emoji or a random SF Symbol in a random color, and the Mac version is an iPhone app in a window. It compiles, it runs, and nobody would mistake it for something Apple shipped.
 
-Apple apps look calm because the system does most of the work. Semantic colors adapt to Dark Mode and accessibility settings, text styles follow Dynamic Type, `List`, `Form`, `NavigationSplitView` and toolbars bring the right spacing, materials and behavior with them. Slop comes from rebuilding those parts by hand. Unslopping means handing them back to the system and keeping your own voice for the one place it matters, the content.
+Apple apps look calm because the system does most of the work. Semantic colors adapt to Dark Mode and accessibility settings, text styles follow Dynamic Type, `List`, `Form`, `NavigationSplitView` and toolbars bring the right spacing, materials and behavior with them. Slop comes from rebuilding those parts by hand. Nativizing means handing them back to the system and keeping your own voice for the one place it matters, the content.
 
 ## What good looks like
 
@@ -39,7 +39,7 @@ Exact values for every pass are in [references/tokens.md](references/tokens.md).
 
 - The features, the data model, the navigation order and the app's name stay.
 - A real brand color stays and becomes the accent color in the asset catalog. A violet-to-blue gradient is not a brand, even when it is in the icon.
-- Custom drawing that is the product, like a canvas, a game board, a chart or a 3D view, stays custom. Unslop the chrome around it.
+- Custom drawing that is the product, like a canvas, a game board, a chart or a 3D view, stays custom. Clean up the chrome around it.
 - An emoji stored in the data only to be shown as an icon is not content. Replace the field with an SF Symbol name, or drop it. An emoji the user typed, like in a note or a message, is content and stays.
 - Do not modernize code that has nothing to do with the interface, like moving from `ObservableObject` to `@Observable`, unless the user asks.
 - Minimum deployment targets stay. When a fix needs a newer OS, wrap it in `if #available` or leave it and say so.

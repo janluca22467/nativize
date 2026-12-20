@@ -1,6 +1,17 @@
 {
-  "name": "unslop-apple",
+  "name": "nativize",
   "description": "Turns vibecoded, AI-looking SwiftUI into apps that feel like they shipped with macOS and iOS",
-  "author": { "name": "janluca22467", "url": "https://github.com/janluca22467" },
-  "homepage": "https://github.com/janluca22467/unslop-apple"
+  "author": {
+    "name": "janluca22467",
+    "url": "https://github.com/janluca22467"
+  },
+  "homepage": "https://github.com/janluca22467/nativize",
+  "license": "MIT",
+  "keywords": [
+    "swiftui",
+    "macos",
+    "ios",
+    "design",
+    "skill"
+  ]
 }

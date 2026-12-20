@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCRIPT = os.path.join(ROOT, "skills", "unslop-apple", "scripts", "audit.py")
+SCRIPT = os.path.join(ROOT, "skills", "nativize", "scripts", "audit.py")
 spec = importlib.util.spec_from_file_location("audit", SCRIPT)
 audit = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(audit)
